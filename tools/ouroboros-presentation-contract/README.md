@@ -37,7 +37,7 @@ This is a first oracle, not a production runtime contract. Candidate cost fields
 
 ## Pareto adversarial corpus
 
-The current source contains 54 authored unit tests. The Pareto additions cover:
+The current source contains 55 authored unit tests. The Pareto additions cover:
 - A resource/perceptual trade-off where both alternatives remain nondominated.
 - Strict dominance and a stable dominator explanation.
 - Hard-budget filtering before dominance.
@@ -51,4 +51,4 @@ The current source contains 54 authored unit tests. The Pareto additions cover:
 - Epsilon-grid equivalence, stable-ID tie-breaking, per-metric positive epsilon validation and policy-byte binding.
 - Decision recomputation and mutation rejection.
 
-The 54 tests are authored, not run; no compile or CI pass is claimed.
+The 55 tests are authored, not run; no compile or CI pass is claimed.
